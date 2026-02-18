@@ -1,0 +1,30 @@
+streamlit
+streamlit is used to build a web UI for your python app.
+create button, textboxes, chatinput etc
+
+
+langchain
+langchain is a framework for our application.
+uses -1.ms,documents,embedding,prompt,chains.
+
+
+langchain-community
+we are using community for extra integration maintain by this library 
+for eg.ollama conectors, documents loader, huggingFace embedding
+
+langchain-core
+core building blocks of langchain
+runnable,output parsers, prompt template
+
+ollama
+run local LLM on your PC
+
+Actaual workinh--
+langchain talks to ollama --ollama talks to the model
+
+In on line -
+streamlit --> UI
+langchain --> AI logic
+langchain- community-->integration
+langchain-core --> internal engine
+ollama --> local LLM Runner
